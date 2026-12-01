@@ -3,7 +3,7 @@
 **Technical Product Owner · Product builder · AI & SaaS**  
 Leeds, UK
 
-I turn real user problems into shipped software—connecting product discovery, roadmaps and delivery with hands-on engineering. My work spans **.NET, Angular, Flutter and applied AI**, from the first product decision through to a working release.
+I turn real user problems into shipped software, connecting product discovery, roadmaps and delivery with hands-on engineering. My work spans **.NET, Angular, Flutter and applied AI**, from the first product decision through to a working release.
 
 I founded **[SoftFinders](https://softfinders.com)**, an AI software decision platform, and I'm developing two more products for the UK market.
 
