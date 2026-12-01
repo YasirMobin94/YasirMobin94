@@ -47,7 +47,8 @@ Speaking and listening practice for people preparing for a UK English test to se
 ## Background
 
 - Professional Scrum Product Owner II (**PSPO II**), Scrum.org
-- MSc Software Engineering and Management
+- MSc Software Engineering and Management, Heilbronn, Germany
+- Professional Agile Leadership™ (**PAL I**), scrum.org
 - Microsoft Certified: Power Platform Fundamentals (**PL-900**)
 
 ## Let's connect
